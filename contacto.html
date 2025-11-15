@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts.js"></script>
+    <title>Contacto</title>
+</head>
+
+<body>
+    <header class="encabezado">
+        <div class="titulo-header">FICHA PERSONAL</div>
+
+        <nav class="menu-header">
+            <a href="home.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+            <div class="modo">🌙</div>
+         </nav>
+    </header>
+    <main>
+        <h2 id="titulo">Franco Di Leva</h2>
+        <div class="cajaform">
+            <form action="mailto:fdileva@gmail.com" class="formulario">
+                <br><label for="fname">Nombre y Apellido:</label><br>
+                <input type="text" id="fname" name="fname">
+                <small class="error"></small><br><br>
+                <label for="lname">Email:</label><br>
+                <input type="text" id="lname" name="lemail" value="">
+                <small class="error"></small><br><br>
+                <label for="lEdad">Edad:</label><br>
+                <input type="number">
+                <small class="error"></small><br><br>
+                <label for="Tcoment">Comentario:</label><br>
+                <textarea name="" id="" cols="50" rows="10"></textarea>
+                <small class="error"></small><br><br>
+                
+                <div class="form-botones">
+                    <a  class="boton">Enviar</a>
+                    <a  class="boton">Borrar</a>
+                </div>
+            </form>
+        </div>
+    <br> 
+    </main>
+    <footer>
+        <p>Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,225 @@
+body {
+    background-color: #a3d6a7a1; 
+    color: #013501; 
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    font-size: 1rem; 
+}
+
+header, footer {
+    background-color: #a3d6a7a1;
+    color: #013501;
+    padding: 1rem; 
+    font-family: 'Roboto Slab', serif;
+    text-align: center;
+}
+
+.imagenes {
+    max-width: 25%;             
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#titulo {
+    font-size: 2.5rem;          
+    text-align: center;
+}
+
+.encabezado {
+    background-color: #a3d6a7a1;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #013501;
+    font-weight: bold;
+}
+
+.titulo-header {
+    font-size: 1.4rem;
+}
+
+.menu-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.menu-header a {
+    color: #013501;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.menu-header a:hover {
+    text-decoration: underline;
+}
+
+.modo {
+    background-color: white;
+    color: black;
+    padding: 0.3rem 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ficha {
+    width: 80%;
+    margin: 2rem auto;
+    background-color: #a3d6a7a1;
+    padding: 1.5rem;
+    border-radius: 20px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.datos p {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.datos span {
+    background-color: #c9ff9e;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+}
+
+.foto-ficha {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.botones-ficha {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.boton {
+    background-color: #3a5d3d;
+    color: white;
+    padding: 0.7rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-family: inherit;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #2b3e2c;
+}
+
+.cajaform {
+    width: 80%;
+    margin: 2rem auto;
+    background-color: #a3d6a7a1;
+    padding: 2rem;
+    border-radius: 20px;
+}
+
+.form-botones {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.formulario {
+    margin-left: 2%;           
+}
+
+.formulario input[type="submit"] {
+  background-color: #3a5d3d;
+  color: white;
+  padding: 0.5rem 1rem;        
+  border: none;
+  border-radius: 0.3rem;       
+  font-size: 0.9rem;           
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.formulario input[type="submit"]:hover {
+  background-color: #2b3e2c;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;                 
+  background-color: #3a5d3d;
+  padding: 1rem;
+  flex-wrap: wrap;             
+}
+
+.menu a {
+  color: #a3d6a7;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+body.oscuro {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+body.oscuro .encabezado {
+    background-color: #333;
+    color: white;
+}
+
+body.oscuro .ficha,
+body.oscuro .form-box {
+    background-color: #444;
+}
+
+body.oscuro .modo {
+    background-color: black;
+    color: white;
+}
+
+.error {
+    color: red;
+    font-size: 0.9rem;
+    height: 1rem;
+}
+
+/* 🔹 Media Queries */
+@media (max-width: 768px) {  /* Tablets */
+  #titulo {
+    font-size: 2rem;
+  }
+  .imagenes {
+    max-width: 100%;
+  }
+  .menu {
+    flex-direction: column;    
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {  /* Celulares */
+  body {
+    font-size: 0.9rem;
+  }
+  #titulo {
+    font-size: 1.5rem;
+  }
+  
+  .formulario {
+    margin-left: 5%;          
+  }
+}
